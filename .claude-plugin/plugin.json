@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "description": "ES: Vuelve a Claude en tu contra para criticar a fondo una idea, un plan o un proyecto entero — sin validar ni suavizar — por ocho ángulos, con investigación de fracasos reales y un veredicto priorizado de qué arreglar. EN: Turn Claude against you to harshly critique an idea, plan, or whole project across eight angles with a prioritized verdict.",
   "author": {
-    "name": "Hainrixz",
-    "url": "https://github.com/Hainrixz"
+    "name": "soyenriquerocha",
+    "url": "https://github.com/soyenriquerocha"
   },
   "homepage": "https://www.tododeia.com/community/abogado-del-diablo",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Hainrixz/abogado-del-diablo.git"
+    "url": "https://github.com/soyenriquerocha/abogado-del-diablo.git"
   },
   "license": "MIT",
   "keywords": [

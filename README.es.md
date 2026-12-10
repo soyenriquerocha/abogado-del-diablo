@@ -43,7 +43,7 @@ que ya no descubres tarde y caro.
 Dentro de una sesión de Claude Code:
 
 ```
-/plugin marketplace add Hainrixz/abogado-del-diablo
+/plugin marketplace add soyenriquerocha/abogado-del-diablo
 /plugin install abogado-del-diablo@abogado-del-diablo
 ```
 
@@ -116,6 +116,6 @@ MIT. Úsalo, modifícalo, compártelo.
 ---
 
 Construido por [tododeia](https://www.tododeia.com) y mantenido por
-[@Hainrixz](https://github.com/Hainrixz). No está afiliado a Anthropic. Si te
+[@soyenriquerocha](https://github.com/soyenriquerocha). No está afiliado a Anthropic. Si te
 salvó de una mala decisión, dale una estrella ⭐ y pásaselo a quien necesite que
 alguien le diga la verdad.

@@ -43,7 +43,7 @@ discover late and expensive.
 Inside a Claude Code session:
 
 ```
-/plugin marketplace add Hainrixz/abogado-del-diablo
+/plugin marketplace add soyenriquerocha/abogado-del-diablo
 /plugin install abogado-del-diablo@abogado-del-diablo
 ```
 
@@ -119,7 +119,7 @@ MIT. Use it, modify it, share it.
 ---
 
 Built by [tododeia](https://www.tododeia.com) and maintained by
-[@Hainrixz](https://github.com/Hainrixz). Not affiliated with Anthropic. If it
+[@soyenriquerocha](https://github.com/soyenriquerocha). Not affiliated with Anthropic. If it
 saved you from a bad decision, drop a ⭐ and pass it to someone who needs the truth.
 
 <!-- marca-agua:inicio -->
